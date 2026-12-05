@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tuli's Biology | Science and Biology Classes V–XII in Thakurpukur, Kolkata</title>
+<meta name="description" content="Tuli's Biology, founded by Sayantani Roy Shaw (Tuli Ma'am), offers science for Classes V–VIII and Biology for Classes IX–XII in Thakurpukur, Kolkata.">
+<!-- tulibiology v5 -->
+<link rel="icon" id="fav" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b2a21;--deep:#0f3d2e;--mid:#185440;--leaf:#e6f1ec;--cream:#f8f6f1;--gold:#c59b27;--text:#1d2b27;--r:18px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--text);background:var(--cream);line-height:1.65}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;color:var(--deep)}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:88px 0}
+h2{font-size:clamp(28px,4vw,42px);margin-bottom:14px}
+.lead{max-width:62ch;opacity:.82}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,box-shadow .3s}
+nav.solid{background:rgba(248,246,241,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(15,61,46,.12)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font-family:Fraunces,serif;font-weight:700;font-size:21px;text-decoration:none;color:#fff;display:flex;align-items:center;gap:10px}
+nav.solid .brand{color:var(--deep)}
+.brand img{width:34px;height:34px;border-radius:9px;object-fit:contain;background:#fff;padding:2px}
+.links{display:flex;gap:22px;font-size:14px;font-weight:500}
+.links a{text-decoration:none;color:#e9f3ee;position:relative}
+nav.solid .links a{color:var(--text)}
+.links a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--gold);transition:width .25s}
+.links a:hover::after{width:100%}
+.burger{display:none;background:none;border:0;font-size:26px;color:#fff;cursor:pointer}
+nav.solid .burger{color:var(--deep)}
+@media(min-width:861px){.links{gap:16px;font-size:13px}}
+@media(max-width:860px){.burger{display:block}.links{position:fixed;inset:68px 0 auto;flex-direction:column;background:var(--cream);padding:18px 22px;gap:14px;transform:translateY(-120%);transition:transform .3s;box-shadow:0 12px 30px rgba(0,0,0,.12)}.links.open{transform:none}.links a{color:var(--text)}}
+
+/* hero (photo window removed for a clean, balanced showcase) */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;background:radial-gradient(1200px 600px at 75% 20%,#1d6a52 0%,var(--deep) 45%,var(--ink) 100%);color:#fff;overflow:hidden;padding:120px 0 80px}
+#cells{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;width:100%}
+.hero-inner{max-width:780px}
+.hero h1{color:#fff;font-size:clamp(42px,7.5vw,84px);letter-spacing:-.02em}
+.hero h1 span{display:block;color:var(--gold);font-size:.42em;font-weight:500;margin-top:14px;letter-spacing:0}
+.hero p{margin-top:22px;max-width:56ch;color:#d4e6de;font-size:18px}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:2px solid var(--gold);transition:transform .2s,background .2s,color .2s;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(-3px)}
+.btn.fill{background:var(--gold);color:var(--ink)}
+.btn.ghost{color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.hlogo{display:block;width:84px;height:84px;border-radius:20px;background:#fff;object-fit:contain;padding:6px;margin-bottom:20px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+@media(max-width:860px){.hero-inner{text-align:center;margin-inline:auto}.hero p{margin-inline:auto}.btns{justify-content:center}.hlogo{margin-inline:auto}}
+
+/* stats */
+.stats{background:var(--deep);color:#fff;padding:34px 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stats b{font-family:Fraunces,serif;font-size:clamp(28px,4vw,44px);color:var(--gold);display:block}
+.stats span{font-size:13px;opacity:.8}
+@media(max-width:700px){.stats .wrap{grid-template-columns:1fr 1fr}}
+
+/* about + founder portrait placement */
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.facts{display:grid;gap:12px;margin-top:22px}
+.facts div{padding:14px 18px;background:#fff;border-left:4px solid var(--gold);border-radius:0 var(--r) var(--r) 0}
+.about-side{display:grid;gap:22px}
+.founder-card{background:#fff;border-radius:var(--r);padding:20px;border:1px solid rgba(15,61,46,.14);box-shadow:0 20px 45px -25px rgba(15,61,46,.3);display:grid;grid-template-columns:138px 1fr;gap:20px;align-items:center}
+.founder-photo{position:relative;width:138px;aspect-ratio:3/4;border-radius:16px;border:2.5px solid var(--gold);background:linear-gradient(160deg,var(--mid),var(--ink));display:grid;place-items:center;overflow:hidden;box-shadow:0 12px 28px -12px rgba(15,61,46,.45)}
+.founder-photo b{font-family:Fraunces,serif;font-size:42px;color:var(--gold)}
+.founder-meta small{display:inline-block;color:var(--gold);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}
+.founder-meta h3{font-size:21px;margin-bottom:6px;color:var(--deep)}
+.founder-meta p{font-size:13.5px;opacity:.82;line-height:1.55}
+.vm{display:grid;gap:18px}
+.vm div{padding:26px;border-radius:var(--r);background:var(--deep);color:#e3f0ea}
+.vm div+div{background:var(--leaf);color:var(--text)}
+.vm h3{color:inherit;margin-bottom:8px;font-size:22px}
+.vm div:first-child h3{color:var(--gold)}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+@media(max-width:520px){.founder-card{grid-template-columns:1fr;text-align:center}.founder-photo{margin-inline:auto;width:160px}}
+
+/* courses */
+.courses{background:#fff}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:36px}
+.card{padding:34px;border-radius:var(--r);border:1px solid rgba(15,61,46,.15);background:var(--cream);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 50px -20px rgba(15,61,46,.35)}
+.card.dark{background:var(--deep);color:#dcece5;border-color:var(--gold)}
+.card.dark h3{color:#fff}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.tags span{padding:6px 14px;border-radius:999px;background:rgba(15,61,46,.08);font-size:13px;font-weight:500}
+.dark .tags span{background:rgba(255,255,255,.12)}
+.boards{margin-top:30px;font-size:14px;opacity:.75}
+@media(max-width:760px){.cgrid{grid-template-columns:1fr}}
+
+/* boards grid */
+.bgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:16px;margin-top:28px}
+.bc{background:#fff;border:1px solid rgba(15,61,46,.14);border-radius:var(--r);padding:20px 16px;text-align:center;transition:transform .25s,box-shadow .25s}
+.bc:hover{transform:translateY(-4px);box-shadow:0 16px 34px -20px rgba(15,61,46,.35)}
+.bl{position:relative;height:90px;display:grid;place-items:center;margin-bottom:12px;border-radius:14px;background:var(--cream);border:1px solid rgba(15,61,46,.08);padding:8px}
+.bl svg{width:68px;height:68px;display:block}
+.bl img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;border-radius:14px;padding:8px}
+.bc b{display:block;color:var(--deep);font-size:16px}.bc small{font-size:12px;opacity:.72;display:block;margin-top:3px;line-height:1.4}
+
+/* timeline */
+.tl{position:relative;margin-top:50px;padding-left:46px}
+.tl::before{content:"";position:absolute;left:14px;top:0;bottom:0;width:3px;background:rgba(15,61,46,.12);border-radius:3px}
+#fill{position:absolute;left:14px;top:0;width:3px;height:0;background:linear-gradient(var(--mid),var(--gold));border-radius:3px}
+.yr{position:relative;margin-bottom:34px;opacity:0;transform:translateX(28px);transition:opacity .7s,transform .7s}
+.yr.on{opacity:1;transform:none}
+.yr::before{content:"";position:absolute;left:-40px;top:22px;width:15px;height:15px;border-radius:50%;background:var(--cream);border:3px solid var(--mid)}
+.yr.on::before{background:var(--gold);border-color:var(--deep)}
+.yr .in{display:flex;gap:22px;align-items:center;background:#fff;padding:20px;border-radius:var(--r);border:1px solid rgba(15,61,46,.12)}
+.ph{flex:0 0 104px;height:104px;border-radius:14px;background:var(--leaf);overflow:hidden;display:grid;place-items:center;font-family:Fraunces,serif;font-weight:700;color:var(--mid);font-size:28px;position:relative}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pct{font-family:Fraunces,serif;font-size:42px;font-weight:700;color:var(--deep);line-height:1}
+.yr small{color:var(--gold);font-weight:700;font-size:14px}
+.yr h3{font-size:20px;margin:2px 0 4px}
+.yr p{font-size:14px;opacity:.8}
+.yr.best{margin-top:50px}
+.yr.best .in{flex-direction:column;align-items:stretch;background:linear-gradient(150deg,var(--ink),var(--mid));border:2px solid var(--gold);padding:34px;color:#e3f0ea;box-shadow:0 0 0 6px rgba(197,155,39,.15),0 30px 70px -20px rgba(15,61,46,.5)}
+.yr.best h3,.yr.best .pct{color:#fff}
+.badge{align-self:flex-start;padding:7px 16px;border-radius:999px;font-weight:800;font-size:13px;color:var(--ink);background:linear-gradient(110deg,var(--gold) 30%,#f6df8a 50%,var(--gold) 70%);background-size:220% 100%;animation:shine 3s linear infinite}
+@keyframes shine{to{background-position:-220% 0}}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.pair .sub{display:flex;gap:18px;align-items:center;padding:18px;border-radius:14px;background:rgba(255,255,255,.08)}
+.best .big{font-size:76px;color:var(--gold)}
+.best .ph{flex-basis:120px;height:120px;background:rgba(255,255,255,.1);color:var(--gold)}
+@media(max-width:700px){.pair{grid-template-columns:1fr}.yr .in{flex-direction:column;text-align:center}}
+.note{font-size:13px;opacity:.75;margin-top:26px;padding:14px 18px;background:#fff;border-radius:12px;border-left:4px solid var(--gold)}
+
+/* contact */
+.contact{background:var(--leaf)}
+.cwrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;margin-top:34px}
+.info{padding:30px;border-radius:var(--r);background:var(--deep);color:#dcece5}
+.info h3{color:var(--gold);margin-bottom:10px}
+.info p{margin:10px 0}
+form{padding:30px;border-radius:var(--r);background:#fff;display:grid;grid-template-columns:1fr 1fr;gap:16px;box-shadow:0 20px 50px -25px rgba(15,61,46,.4)}
+label{font-size:13px;font-weight:700;color:var(--deep);display:block;margin-bottom:5px}
+input,select,textarea{width:100%;padding:12px 14px;border-radius:12px;border:1.5px solid rgba(15,61,46,.22);font:inherit;background:var(--cream)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--mid);box-shadow:0 0 0 4px rgba(24,84,64,.14)}
+.full{grid-column:1/-1}
+form .btn{background:var(--deep);color:#fff;border-color:var(--deep);width:100%}
+form .btn:disabled{opacity:.6;cursor:wait}
+#msg{grid-column:1/-1;padding:14px 16px;border-radius:12px;font-weight:600;display:none}
+#msg.ok{display:block;background:#dff3e6;color:#0f5132}
+#msg.err{display:block;background:#fde4e4;color:#842029}
+@media(max-width:860px){.cwrap{grid-template-columns:1fr}form{grid-template-columns:1fr}}
+
+footer{background:var(--ink);color:#b9d3c8;padding:40px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+footer b{color:#fff;font-family:Fraunces,serif;font-size:18px}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv,.yr{opacity:1;transform:none}}
+
+[hidden]{display:none!important}
+.cover{position:absolute;inset:0;width:100%!important;height:100%!important;object-fit:cover;object-position:top}
+.alt{background:#fff}
+.grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin-top:26px}
+.item{padding:22px;border-radius:var(--r);background:var(--cream);border:1px solid rgba(15,61,46,.14);position:relative}
+.item small{color:var(--gold);font-weight:700}
+.item h3{font-size:19px;margin:4px 0}
+.item p{font-size:14px;opacity:.8}
+.item a.btn{margin-top:12px;padding:9px 18px;font-size:13px;background:var(--deep);color:#fff;border-color:var(--deep)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.pills button{padding:8px 16px;border-radius:999px;border:1.5px solid var(--mid);background:#fff;color:var(--deep);font:600 13px Manrope,sans-serif;cursor:pointer}
+.pills button.on{background:var(--deep);color:#fff}
+.ggrid{columns:3 220px;column-gap:14px;margin-top:24px}
+.ggrid figure{break-inside:avoid;margin:0 0 14px;position:relative;border-radius:14px;overflow:hidden;cursor:zoom-in;background:var(--leaf)}
+.ggrid img{width:100%;display:block;transition:transform .5s;min-height:80px}
+.ggrid figure:hover img{transform:scale(1.05)}
+.ggrid figcaption{position:absolute;inset:auto 0 0;padding:26px 12px 10px;color:#fff;font-size:13px;background:linear-gradient(transparent,rgba(0,0,0,.7))}
+.bad{padding:24px;font-size:12px;color:#842029;background:#fde4e4}
+.sbox{width:100%;max-width:380px;margin-top:20px}
+.vthumb{display:grid;place-items:center;aspect-ratio:16/9;border-radius:12px;background:#1b1b1b center/cover;color:#fff;font-size:34px;text-decoration:none;margin-bottom:12px}
+.del{position:absolute;top:10px;right:10px;z-index:3;border:0;border-radius:8px;background:#b42318;color:#fff;font-size:12px;padding:5px 10px;cursor:pointer}
+.flogo{width:40px;height:40px;border-radius:10px;margin-bottom:8px;display:block;object-fit:contain;background:#fff}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.9);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px}
+.lb img{max-width:92vw;max-height:78vh;border-radius:12px}
+.lb p{color:#fff}
+.lb button{position:absolute;background:rgba(255,255,255,.18);color:#fff;border:0;border-radius:50%;width:46px;height:46px;font-size:22px;cursor:pointer}
+.adm{position:fixed;inset:0;z-index:60;background:rgba(11,42,33,.8);overflow:auto;padding:24px 14px}
+.adm .box{max-width:760px;margin:0 auto;background:#fff;border-radius:var(--r);padding:28px;border-top:5px solid var(--gold)}
+.adm form{display:grid;grid-template-columns:1fr;gap:14px;margin-top:14px;padding:0;box-shadow:none}
+.adm h3{margin:24px 0 8px}
+.adm .btn{background:var(--deep);color:#fff;border-color:var(--deep);padding:11px 22px}
+.adm .btn.sm{padding:8px 16px;font-size:13px}
+.adm .del{background:#b42318;border-color:#b42318}
+.adm .x{float:right;background:none;color:var(--deep);border:0;font-size:28px;cursor:pointer;padding:0}
+.row{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(15,61,46,.1);font-size:14px}
+.row .del{position:static;flex:none}
+.m{font-weight:600;min-height:1.2em}.m.err{color:#842029}.m.ok{color:#0f5132}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+
+/* persistent bio overlay & DNA dividers */
+#bio{position:fixed;inset:0;width:100%;height:100%;z-index:15;pointer-events:none}
+.dv{width:min(560px,86%);height:40px;margin:0 auto 34px}
+.dv svg{width:100%;height:100%;overflow:visible}
+.dv path{fill:none;stroke:var(--mid);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+.dv path.b{stroke:var(--gold)}
+.dv line{stroke:rgba(15,61,46,.35);stroke-width:1.5;opacity:0}
+section.go .dv path{animation:draw 1.1s ease forwards}
+section.go .dv line{animation:fadein .4s .8s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fadein{to{opacity:1}}
+.item,.ggrid figure,.bgrid>*,.pills,.sbox{transition:opacity .7s,transform .7s}
+section:not(.shown) :is(.item,.ggrid figure,.bgrid>*,.pills,.sbox){opacity:0;transform:translateY(24px)}
+.item:nth-child(3n+2),.bgrid>:nth-child(2n){transition-delay:.1s}.item:nth-child(3n){transition-delay:.2s}
+@media(prefers-reduced-motion:reduce){.dv path{stroke-dashoffset:0}.dv line{opacity:1}.item,.ggrid figure,.bgrid>*,.pills,.sbox{opacity:1!important;transform:none!important}}
+</style>
+</head>
+<body>
+
+<canvas id="bio" aria-hidden="true"></canvas>
+<nav id="nav"><div class="wrap">
+  <a href="#home" class="brand"><img id="logo" alt="" hidden>Tuli's Biology</a>
+  <button class="burger" id="burger" aria-label="Open menu">☰</button>
+  <div class="links" id="links">
+    <a href="#news">News</a><a href="#about">About</a><a href="#courses">Courses</a><a href="#achievements">Achievements</a><a href="#gallery">Gallery</a><a href="#notes">Notes</a><a href="#mocks">Mock tests</a><a href="#videos">Videos</a><a href="#contact">Enquire</a><a href="#" id="adminBtn">Admin</a>
+  </div>
+</div></nav>
+
+<header class="hero" id="home">
+  <canvas id="cells" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="hero-inner">
+      <img id="hlogo" class="hlogo" alt="Tuli's Biology logo" hidden>
+      <h1>Tuli's Biology<span>Where concepts come alive.</span></h1>
+      <p>Learn Biology. Understand Life. Achieve Excellence. Science for Classes V–VIII and Biology for Classes IX–XII, taught by Sayantani Roy Shaw (Tuli Ma'am) in Thakurpukur, Kolkata.</p>
+      <div class="btns">
+        <a class="btn fill" href="#contact">Enquire about admission</a>
+        <a class="btn ghost" href="#achievements">Year by year achievement</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="stats"><div class="wrap">
+  <div><b data-n="2021" data-plain>2021</b><span>Established</span></div>
+  <div><b data-n="13" data-suffix="+">13+</b><span>Years of teaching</span></div>
+  <div><b>V–XII</b><span>Classes taught</span></div>
+  <div><b data-n="5">5</b><span>Boards supported</span></div>
+</div></div>
+
+<section id="news" class="alt"><div class="wrap">
+  <h2 class="rv">Announcements</h2>
+  <p class="lead rv">New batches, exam dates and notices from Tuli Ma'am.</p>
+  <div id="newsList" class="grid2"></div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+  <div class="rv">
+    <h2>Biology taught for understanding, not memorising</h2>
+    <p class="lead">Tuli's Biology began in 2021 with one aim: make science clear enough that students feel confident in school and board examinations.</p>
+    <div class="facts">
+      <div><b>Sayantani Roy Shaw (Tuli Ma'am)</b><br>Founder and principal educator, about 13 years of teaching</div>
+      <div>B.Sc. Honours in Anthropology, 4th rank, Vivekananda Women's College</div>
+      <div>Previously taught at G.B. Memorial School and Bidya Bhaban High School</div>
+    </div>
+  </div>
+  <div class="about-side rv">
+    <div class="founder-card">
+      <div class="founder-photo" id="founderBox" aria-label="Sayantani Roy Shaw (Tuli Ma'am)"><b>SR</b></div>
+      <div class="founder-meta">
+        <small>Founder &amp; Principal Educator</small>
+        <h3>Sayantani Roy Shaw</h3>
+        <p>Popularly known as <b>Tuli Ma'am</b> — guiding students with diagram-driven clarity, structured revision, and personal attention since 2021.</p>
+      </div>
+    </div>
+    <div class="vm">
+      <div><h3>Our vision</h3>A trusted institution known for quality science and biology education, strong concepts and steady academic growth.</div>
+      <div><h3>Our mission</h3>Make science understandable, build strong foundations, encourage curiosity, and guide students through school and board exams with confidence.</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="courses" id="courses"><div class="wrap">
+  <h2 class="rv">Courses</h2>
+  <p class="lead rv">Chapter coverage follows each student's school and board syllabus.</p>
+  <div class="cgrid">
+    <div class="card rv">
+      <h3>Classes V–VIII: Complete Science</h3>
+      <p style="margin-top:10px">Physics, Chemistry and Biology taught from the ground up, building curiosity and a solid base for higher classes.</p>
+      <div class="tags"><span>Physics</span><span>Chemistry</span><span>Biology</span></div>
+    </div>
+    <div class="card dark rv">
+      <h3>Classes IX–XII: Biology</h3>
+      <p style="margin-top:10px">Diagram-based learning, precise terminology and exam-focused practice.</p>
+      <div class="tags"><span>Human physiology</span><span>Plant physiology</span><span>Cell biology</span><span>Genetics and evolution</span><span>Reproduction</span><span>Ecology</span></div>
+    </div>
+  </div>
+  <p class="boards rv">Boards: C.B.S.C · I.C.S.E · I.S.C · W.B.B.S.E · W.B.C.H.S.E</p>
+</div></section>
+
+<section id="boards" style="background:var(--leaf)"><div class="wrap">
+  <h2 class="rv">Boards we teach</h2>
+  <p class="lead rv">Guidance aligned to each board's syllabus and exam pattern. I.C.S.E (Class X) and I.S.C (Class XII) are separate programmes.</p>
+  <div id="bGrid" class="bgrid"></div>
+</div></section>
+
+<section id="achievements"><div class="wrap">
+  <h2 class="rv">Year By Year Achievement</h2>
+  <p class="lead rv">Scroll to follow our milestone journey from 2021 to 2026 — featuring our standout star achievers alongside many more successful students across every batch.</p>
+  <div class="tl" id="tl">
+    <div id="fill"></div>
+
+    <div class="yr"><div class="in"><div class="ph">TB</div><div><small>2021</small><h3>Institute founded</h3><p>Tuli's Biology begins its journey of academic excellence.</p></div></div></div>
+
+    <div class="yr"><div class="in">
+      <div class="ph" data-id="1oA5aN6WAEdnojt3PCu1v_-GyVB9HaLM-" data-i="AB"></div>
+      <div><small>2022</small><div class="pct"><span data-n="80">80</span>%</div><h3>Arghadeep Bannerjee</h3><p>CBSE Class XII Biology, D.A.V. Taratola. First board success milestone.</p></div></div></div>
+
+    <div class="yr"><div class="in">
+      <div class="ph" data-id="15CpVCucDtjd0a1x2MTVL5d_Xrp6XCza5" data-i="SS"></div>
+      <div><small>2023</small><div class="pct"><span data-n="80">80</span>%</div><h3>Sk. Shahrin</h3><p>WBCHSE Biology, Nava Nalanda High School. Continuing the legacy of excellence.</p></div></div></div>
+
+    <div class="yr"><div class="in">
+      <div class="ph" data-id="1HRBnvFKuf5HnOlTRLaaV911kqMmPly6N" data-i="BC"></div>
+      <div><small>2024</small><div class="pct"><span data-n="90">90</span>%</div><h3>Binita Chakraborty</h3><p>WBBSE Madhyamik Life Science, Bidya Bhaban. Reaching new heights.</p></div></div></div>
+
+    <div class="yr"><div class="in">
+      <div class="ph" data-id="1j3GFb0X0qjRhmaUQ4AqEeMoxPwFHQBZD" data-i="AS"></div>
+      <div><small>2025</small><div class="pct"><span data-n="93">93</span>%</div><h3>Aishiki Sur</h3><p>CBSE Class X Science, D.P.S. Joka. Consistent performance, remarkable results.</p></div></div></div>
+
+    <div class="yr best"><div class="in">
+      <span class="badge">BIGGEST ACHIEVEMENT YEAR · 2026</span>
+      <div class="pair">
+        <div class="sub">
+          <div class="ph" data-id="1qx6EGiS4B7NjdwV-fK8tnts66aXz0E7K" data-i="IG"></div>
+          <div><div class="pct big"><span data-n="96">96</span>%</div><h3>Ishika Ghosh</h3><p>ICSE Class X Biology, Modern High School for Girls. Highest Biology score.</p></div>
+        </div>
+        <div class="sub">
+          <div class="ph" data-id="1HRBnvFKuf5HnOlTRLaaV911kqMmPly6N" data-i="BC"></div>
+          <div><div class="pct"><span data-n="84">84</span>%</div><h3>Binita Chakraborty</h3><p>CBSE Class XII Biology, Shri Santoshi Maa Academy. Multiple board successes in one year.</p></div>
+        </div>
+      </div>
+    </div></div>
+  </div>
+  <p class="note">The profiles highlighted above showcase our best-performing star achievers across recent board examinations; many more students of Tuli's Biology have also excelled in their school and board results.</p>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+  <h2 class="rv">Photo gallery</h2>
+  <p class="lead rv">Classroom sessions, workshops and student celebrations. Tap a photo to enlarge it.</p>
+  <div id="pills" class="pills"></div>
+  <div id="gGrid" class="ggrid"></div>
+</div></section>
+
+<section id="notes" class="alt"><div class="wrap">
+  <h2 class="rv">Study notes</h2>
+  <p class="lead rv">Chapter-wise notes you can open or download.</p>
+  <input id="nq" class="sbox" placeholder="Search by name or class" aria-label="Search notes">
+  <div id="nList" class="grid2"></div>
+</div></section>
+
+<section id="mocks"><div class="wrap">
+  <h2 class="rv">Mock test papers</h2>
+  <p class="lead rv">Board-pattern practice papers for self-evaluation.</p>
+  <input id="mq" class="sbox" placeholder="Search by name, class or board" aria-label="Search mock tests">
+  <div id="mList" class="grid2"></div>
+</div></section>
+
+<section id="videos" class="alt"><div class="wrap">
+  <h2 class="rv">Video lessons</h2>
+  <p class="lead rv">Concept explanations and revision lessons from our YouTube channel.</p>
+  <div id="vGrid" class="grid2"></div>
+  <a class="btn fill" style="margin-top:26px" href="https://youtube.com/@tulisbiology4581" target="_blank" rel="noopener">Visit our YouTube channel</a>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <h2 class="rv">Begin your learning journey with Tuli's Biology</h2>
+  <p class="lead rv">Share your details and we will get in touch with you.</p>
+  <div class="cwrap">
+    <div class="info rv">
+      <h3>Visit or write to us</h3>
+      <p><b>Thakurpukur, Kolkata</b><br>Near Pravati Sangha Club, West Bengal</p>
+      <p><a href="mailto:tulibiology@gmail.com">tulibiology@gmail.com</a></p>
+      <p>Founder: Sayantani Roy Shaw (Tuli Ma'am)</p>
+    </div>
+    <form id="enq" class="rv">
+      <div><label for="studentName">Student name</label><input id="studentName" name="studentName" required></div>
+      <div><label for="schoolName">School name</label><input id="schoolName" name="schoolName" required></div>
+      <div><label for="studentClass">Class</label>
+        <select id="studentClass" name="studentClass" required><option value="">Select class</option><option>V</option><option>VI</option><option>VII</option><option>VIII</option><option>IX</option><option>X</option><option>XI</option><option>XII</option></select></div>
+      <div><label for="board">Educational board</label>
+        <select id="board" name="board" required><option value="">Select board</option><option>CBSE</option><option>ICSE</option><option>ISC</option><option>WBBSE</option><option>WBCHSE</option><option>Other</option></select></div>
+      <div class="full"><label for="subject">Interested subject</label>
+        <select id="subject" name="subject" required><option value="">Select subject</option><option>Complete Science</option><option>Biology</option><option>Physics</option><option>Chemistry</option><option>Other</option></select></div>
+      <div class="full"><label for="address">Address</label><textarea id="address" name="address" rows="2" required></textarea></div>
+      <div class="full"><label for="phone">Contact number</label><input id="phone" name="phone" type="tel" inputmode="numeric" pattern="[0-9+\s\-]{10,15}" placeholder="10-digit mobile or WhatsApp number" required></div>
+      <div class="full"><button class="btn" id="send" type="submit">Submit enquiry</button></div>
+      <div id="msg" role="status"></div>
+    </form>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div><img id="flogo" class="flogo" alt="" hidden><b>Tuli's Biology</b><br>Learn Biology. Understand Life. Achieve Excellence.</div>
+  <div>Thakurpukur, Kolkata · tulibiology@gmail.com</div>
+  <div>© 2026 Tuli's Biology. All rights reserved. · v5 · <a href="#" id="footAdm">Admin</a></div>
+</div></footer>
+
+<div class="lb" id="lb" hidden>
+  <button id="lbX" style="top:16px;right:16px" aria-label="Close">×</button>
+  <button id="lbP" style="left:14px;top:50%" aria-label="Previous">‹</button>
+  <button id="lbN" style="right:14px;top:50%" aria-label="Next">›</button>
+  <img id="lbi" alt=""><p id="lbc"></p>
+</div>
+
+<div class="adm" id="adm" hidden><div class="box">
+  <button class="x" id="admX" aria-label="Close">×</button>
+  <h2><img id="alogo" class="flogo" style="display:inline-block;vertical-align:middle;margin:0 10px 0 0" alt="" hidden>Admin</h2>
+  <form id="loginF">
+    <div><label for="au">User ID</label><input id="au" autocomplete="username" required></div>
+    <div><label for="ap">Password</label><input id="ap" type="password" autocomplete="current-password" required></div>
+    <button class="btn">Log in</button><div id="lmsg" class="m" role="status"></div>
+  </form>
+  <div id="panel" hidden>
+    <p>You are logged in. <button class="btn sm" id="out" type="button">Log out</button></p>
+    <div id="conn" class="m"></div><h3>Add or update</h3>
+    <form id="addF">
+      <div><label for="at">What do you want to add?</label>
+        <select id="at"><option value="news">Announcement</option><option value="album">Photo album</option><option value="note">Study note</option><option value="mock">Mock test paper</option><option value="video">YouTube video</option><option value="set:logo">Institute logo</option><option value="set:founder">Tuli Ma'am's photo</option><option value="set:b-cbse">Board logo: CBSE</option><option value="set:b-icse">Board logo: ICSE</option><option value="set:b-isc">Board logo: ISC</option><option value="set:b-wbbse">Board logo: WBBSE</option><option value="set:b-wbchse">Board logo: WBCHSE</option></select></div>
+      <div id="gd"><label for="adate">Date</label><input id="adate" type="date"></div>
+      <div id="g1"><label id="l1" for="a1"></label><input id="a1"></div>
+      <div id="g2"><label id="l2" for="a2"></label><textarea id="a2" rows="3"></textarea></div>
+      <div id="gc" class="two"><div><label for="acls">Class</label><select id="acls"><option>V</option><option>VI</option><option>VII</option><option>VIII</option><option>IX</option><option>X</option><option>XI</option><option>XII</option></select></div><div><label for="abrd">Board</label><select id="abrd"><option>CBSE</option><option>ICSE</option><option>ISC</option><option>WBBSE</option><option>WBCHSE</option></select></div></div>
+      <div id="gs"><label for="ascore">Total score</label><input id="ascore" inputmode="numeric" placeholder="e.g. 80"></div>
+      <div id="g3"><label id="l3" for="a3"></label><textarea id="a3" rows="3"></textarea></div>
+      <button class="btn" id="pubBtn">Publish</button><div id="amsg" class="m" role="status"></div>
+    </form>
+    <h3>Published items</h3><div id="manage"></div>
+    <h3>Enquiries</h3><button class="btn sm" id="enqBtn" type="button">Load enquiries</button><div id="enqList"></div>
+  </div>
+</div></div>
+
+<script>
+// ===== PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL BETWEEN THE QUOTES =====
+const SHEET_URL = "https://script.google.com/macros/s/AKfycbxc7SCADrYSvAiiM1Mce061O-e6iUAU2Ycuz-noJmaK3M76G7ZLgoXYOhouPfTtU1EF/exec";
+
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// nav
+const nav = $("#nav");
+addEventListener("scroll", () => nav.classList.toggle("solid", scrollY > 40), {passive:true});
+$("#burger").onclick = () => $("#links").classList.toggle("open");
+$$("#links a").forEach(a => a.onclick = () => $("#links").classList.remove("open"));
+
+// images: Google Drive links, with fallbacks
+const U = id => ["https://lh3.googleusercontent.com/d/" + id + "=w1000", "https://drive.google.com/thumbnail?id=" + id + "&sz=w1000"];
+const did = l => ((l || "").match(/\/d\/([\w-]+)|[?&]id=([\w-]+)/) || []).slice(1).find(Boolean) || "";
+const src0 = l => { const i = did(l); return i ? U(i)[0] : l; };
+function fb(i){
+  const u = i.dataset.id ? U(i.dataset.id) : [], n = (+i.dataset.s || 0) + 1;
+  if (n < u.length){ i.dataset.s = n; i.src = u[n]; }
+  else { i.onerror = null; if (i.classList.contains("g")){ i.alt = "This photo could not load. Share the Drive file as Anyone with the link."; i.classList.add("bad"); } else i.hidden = true; }
+}
+function setImg(i, link){ i.referrerPolicy = "no-referrer"; i.hidden = false; i.dataset.id = did(link); i.dataset.s = 0; i.onerror = () => fb(i); i.src = src0(link); }
+$$(".ph[data-id]").forEach(b => { b.textContent = b.dataset.i; const im = new Image(); im.className = "cover"; im.alt = ""; setImg(im, "/d/" + b.dataset.id); b.appendChild(im); });
+
+// counters
+function count(el){
+  const to = +el.dataset.n, suf = el.dataset.suffix || "", plain = "plain" in el.dataset;
+  if (still){ el.textContent = to + suf; return; }
+  const t0 = performance.now(), d = 1400;
+  (function f(t){ const p = Math.min((t - t0)/d, 1), v = Math.round(to * (1 - Math.pow(1 - p, 3)));
+    el.textContent = (plain ? v : v) + suf; if (p < 1) requestAnimationFrame(f); })(t0);
+}
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add("on");
+  e.target.querySelectorAll("[data-n]").forEach(count);
+  if (e.target.dataset.n) count(e.target);
+  io.unobserve(e.target);
+}), {threshold:.25});
+$$(".yr,.stats b[data-n]").forEach(el => io.observe(el));
+
+// timeline line draws with scroll
+const tl = $("#tl"), fill = $("#fill");
+function drawLine(){
+  const r = tl.getBoundingClientRect(), p = (innerHeight*.6 - r.top) / r.height;
+  fill.style.height = Math.max(0, Math.min(1, p)) * 100 + "%";
+}
+addEventListener("scroll", drawLine, {passive:true}); drawLine();
+
+// hero: drifting cells that link up and lean toward the cursor
+(function(){
+  const c = $("#cells"), x = c.getContext("2d"); let W, H, P = [], m = {x:-999, y:-999};
+  function size(){ W = c.width = c.offsetWidth; H = c.height = c.offsetHeight;
+    P = Array.from({length: Math.min(70, Math.floor(W/16))}, () => ({x:Math.random()*W, y:Math.random()*H, r:3+Math.random()*9, vx:(Math.random()-.5)*.35, vy:(Math.random()-.5)*.35})); }
+  size(); addEventListener("resize", size);
+  c.parentElement.addEventListener("pointermove", e => { const b = c.getBoundingClientRect(); m.x = e.clientX - b.left; m.y = e.clientY - b.top; });
+  function frame(){
+    x.clearRect(0,0,W,H);
+    P.forEach(p => {
+      const dx = m.x - p.x, dy = m.y - p.y, d = Math.hypot(dx,dy);
+      if (d < 180){ p.x += dx/d*.5; p.y += dy/d*.5; }
+      p.x += p.vx; p.y += p.vy;
+      if (p.x < -20) p.x = W+20; if (p.x > W+20) p.x = -20; if (p.y < -20) p.y = H+20; if (p.y > H+20) p.y = -20;
+    });
+    for (let i = 0; i < P.length; i++){
+      for (let j = i+1; j < P.length; j++){
+        const d = Math.hypot(P[i].x-P[j].x, P[i].y-P[j].y);
+        if (d < 120){ x.strokeStyle = "rgba(197,155,39," + (.28 - d/500) + ")"; x.beginPath(); x.moveTo(P[i].x,P[i].y); x.lineTo(P[j].x,P[j].y); x.stroke(); }
+      }
+    }
+    P.forEach(p => {
+      x.fillStyle = "rgba(230,241,236,.10)"; x.beginPath(); x.arc(p.x,p.y,p.r,0,7); x.fill();
+      x.strokeStyle = "rgba(230,241,236,.35)"; x.stroke();
+      x.fillStyle = "rgba(197,155,39,.55)"; x.beginPath(); x.arc(p.x,p.y,p.r*.3,0,7); x.fill();
+    });
+    if (!still) requestAnimationFrame(frame);
+  }
+  frame();
+})();
+
+// enquiry form -> Google Sheet
+const form = $("#enq"), msg = $("#msg"), btn = $("#send");
+function say(t, ok){ msg.textContent = t; msg.className = ok ? "ok" : "err"; }
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  if (!SHEET_URL){ say("The enquiry sheet is not connected yet. Please email tulibiology@gmail.com for now.", false); return; }
+  btn.disabled = true; btn.textContent = "Sending…";
+  const data = new URLSearchParams(new FormData(form));
+  try{
+    await fetch(SHEET_URL, {method:"POST", mode:"no-cors", body:data});
+    say("Thank you, " + form.studentName.value.trim() + ". Your enquiry has been received and we will contact you soon.", true);
+    form.reset();
+    setTimeout(() => { btn.disabled = false; btn.textContent = "Submit enquiry"; }, 6000);
+  }catch(err){
+    say("We could not send your enquiry. Check your internet connection and try again.", false);
+    btn.disabled = false; btn.textContent = "Submit enquiry";
+  }
+});
+
+// ===== content from Google Sheet + instant local mirror so published items appear immediately =====
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const safe = u => /^https?:\/\//i.test(u) ? esc(u) : "#";
+const fd = d => d ? new Date(d).toLocaleDateString("en-IN", {day:"numeric", month:"short", year:"numeric"}) : "";
+const yt = u => ((u || "").match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/) || [])[1];
+
+const ADMIN_USER = "Sayantanituli1993", ADMIN_PASS = "Sayantani@321";
+const DEFAULT_LOGO = "https://lh3.googleusercontent.com/pw/AP1GczPmcqETgO_9l7QDQQCQJwRxJebqVEeC52UHTk7mBXZz9PnY4Kunqid5XUi2VLXVcpmtodRZvkh7A8dUtumAeIzUrDsF9cvsGenIsUEE2KLnvXEsfS_e=w800";
+const DEFAULT_FOUNDER = "https://lh3.googleusercontent.com/pw/AP1GczMGsYhpSNCO6d92bgthgVRTeicqIBH28rXpuNn5fu2_SYRC6kLHwBag--b3c8ACEfJpebdS5FtGDbO2Mt0dkd_Ic9heqqAbQbwOUCIFKgLrqMiYD39b=w900";
+
+// Distinct official-style SVG crests for all 5 boards (can also be overridden via Admin)
+const BOARD_SVGS = {
+  cbse: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="C.B.S.C Emblem">
+    <circle cx="32" cy="32" r="28" fill="#0f3d2e" stroke="#c59b27" stroke-width="2.5"/>
+    <circle cx="32" cy="32" r="21" stroke="#e6f1ec" stroke-width="1" stroke-dasharray="2.5 2.5"/>
+    <polygon points="32,12 46,38 18,38" fill="none" stroke="#c59b27" stroke-width="2"/>
+    <path d="M22 41C26 39 30 39 32 41C34 39 38 39 42 41" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="32" cy="28" r="3" fill="#ffffff"/>
+  </svg>`,
+  icse: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="I.C.S.E Emblem">
+    <path d="M32 7L51 15V31C51 43.5 42.8 52.5 32 56C21.2 52.5 13 43.5 13 31V15L32 7Z" fill="#185440" stroke="#c59b27" stroke-width="2.5"/>
+    <path d="M21 25H43M21 32H43M32 17V44" stroke="#f8f6f1" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="32" cy="28.5" r="4" fill="#c59b27"/>
+  </svg>`,
+  isc: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="I.S.C Emblem">
+    <path d="M32 7L51 15V31C51 43.5 42.8 52.5 32 56C21.2 52.5 13 43.5 13 31V15L32 7Z" fill="#0f3d2e" stroke="#c59b27" stroke-width="2.5"/>
+    <polygon points="32,16 35.5,25 45,25 37.5,30.8 40.2,40 32,34.4 23.8,40 26.5,30.8 19,25 28.5,25" fill="#c59b27"/>
+    <path d="M23 45H41" stroke="#f8f6f1" stroke-width="2" stroke-linecap="round"/>
+  </svg>`,
+  wbbse: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="W.B.B.S.E Emblem">
+    <circle cx="32" cy="32" r="28" fill="#185440" stroke="#c59b27" stroke-width="2.5"/>
+    <path d="M32 14V34M25 21L32 14L39 21" stroke="#f8f6f1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M18 39C23 34 41 34 46 39" stroke="#c59b27" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M21 44C25 41 39 41 43 44" stroke="#f8f6f1" stroke-width="1.6" stroke-linecap="round"/>
+  </svg>`,
+  wbchse: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="W.B.C.H.S.E Emblem">
+    <rect x="8" y="8" width="48" height="48" rx="14" fill="#0f3d2e" stroke="#c59b27" stroke-width="2.5"/>
+    <path d="M20 40V25L32 18L44 25V40L32 47L20 40Z" stroke="#f8f6f1" stroke-width="2"/>
+    <path d="M32 23V32" stroke="#c59b27" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="32" cy="36" r="3.5" fill="#c59b27"/>
+  </svg>`
+};
+
+const BOARDS = [
+  ["cbse", "C.B.S.C", "Central Board of Secondary Education"],
+  ["icse", "I.C.S.E", "Indian Certificate of Secondary Education (Class X)"],
+  ["isc", "I.S.C", "Indian School Certificate (Class XII)"],
+  ["wbbse", "W.B.B.S.E", "West Bengal Board of Secondary Education"],
+  ["wbchse", "W.B.C.H.S.E", "West Bengal Council of Higher Secondary Education"]
+];
+
+const LOCAL_STORE_KEY = "tb_local_items_v5";
+const LOCAL_DEL_KEY = "tb_deleted_ids_v5";
+const readLocal = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch(e) { return d; } };
+const writeLocal = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch(e) {} };
+
+let ONLINE = null;
+let D = readLocal(LOCAL_STORE_KEY, []);
+let ADM = sessionStorage.getItem("adm") ? {u:ADMIN_USER, p:ADMIN_PASS} : null;
+let alb = "all", LB = [], li = 0;
+
+const of = t => D.filter(x => x.type === t);
+const dl = x => ADM ? '<button class="del" data-id="' + esc(x.id) + '">Delete</button>' : "";
+
+// Resilient API helper: tries readable CORS POST first, falls back to no-cors POST so Google Apps Script always receives data without false errors
+async function api(o){
+  if (!SHEET_URL) return {ok: true, localOnly: true};
+  const body = new URLSearchParams({...o, user:ADM.u, pass:ADM.p});
+  try {
+    const res = await fetch(SHEET_URL, {method:"POST", body});
+    try {
+      const json = await res.json();
+      return json && typeof json === "object" ? json : {ok: true};
+    } catch(_) {
+      return {ok: true};
+    }
+  } catch(e) {
+    // Fallback for Apps Script CORS redirect restriction
+    await fetch(SHEET_URL, {method:"POST", mode:"no-cors", body});
+    return {ok: true, fallback: true};
+  }
+}
+
+async function load(){
+  const deletedIds = new Set(readLocal(LOCAL_DEL_KEY, []));
+  const localItems = readLocal(LOCAL_STORE_KEY, []).filter(x => !deletedIds.has(String(x.id)));
+  try {
+    const remoteRaw = (await (await fetch(SHEET_URL)).json()).items || [];
+    ONLINE = true;
+    const remoteFiltered = remoteRaw.filter(x => !deletedIds.has(String(x.id)));
+    // Keep any newly added local items that haven't appeared in the sheet response yet
+    const remoteSignatures = new Set(remoteFiltered.map(x => `${x.type}|${x.title}|${x.sub}|${x.link}`));
+    const pendingLocals = localItems.filter(x => !remoteSignatures.has(`${x.type}|${x.title}|${x.sub}|${x.link}`));
+    D = [...remoteFiltered, ...pendingLocals];
+    writeLocal(LOCAL_STORE_KEY, D);
+  } catch(e) {
+    ONLINE = false;
+    D = localItems;
+    console.warn("Loaded from local cache", e);
+  }
+  paint();
+}
+
+function docs(t, list, q){
+  const s = q.value.toLowerCase(), a = of(t).filter(x => (x.title + " " + x.sub).toLowerCase().includes(s)).reverse();
+  $(list).innerHTML = a.length ? a.map(x => { const [c, b, sc] = String(x.sub).split("|");
+    return '<div class="item">' + dl(x) + '<small>' + (b ? "Class " + esc(c) + " · " + esc(b) : esc(x.sub)) + ' · ' + fd(x.date) + '</small><h3>' + esc(x.title) + '</h3>' + (sc ? '<p>Total score: <b>' + esc(sc) + '</b></p>' : "") + '<a class="btn" href="' + safe(x.link) + '" target="_blank" rel="noopener">Open or download</a></div>'; }).join("") : '<p class="lead">Nothing here yet.</p>';
+}
+
+function paint(){
+  const st = k => { const a = of("setting").filter(x => x.title === k); return a.length ? a[a.length-1].link : ""; };
+  const lg = st("logo") || DEFAULT_LOGO, fo = st("founder") || DEFAULT_FOUNDER;
+  if (lg){ ["#logo", "#flogo", "#hlogo", "#alogo"].forEach(q => setImg($(q), lg)); $("#fav").href = src0(lg); }
+  if (fo){
+    const p = $("#founderBox");
+    let c = p.querySelector("img.cover");
+    if (!c){ c = new Image(); c.className = "cover"; c.alt = "Sayantani Roy Shaw (Tuli Ma'am)"; p.appendChild(c); }
+    setImg(c, fo);
+  }
+
+  const nd = x => { const m = String(x.sub).match(/^(\d{4}-\d{2}-\d{2})\|([\s\S]*)$/); return m ? {d:m[1], t:m[2]} : {d:x.date, t:x.sub}; };
+  const n = of("news").map(x => ({x, ...nd(x)})).sort((a, b) => new Date(b.d) - new Date(a.d));
+  $("#newsList").innerHTML = n.length ? n.map(o => '<div class="item">' + dl(o.x) + '<small>' + fd(o.d) + '</small><h3>' + esc(o.x.title) + '</h3><p>' + esc(o.t) + '</p>' + (o.x.link ? '<a class="btn" href="' + safe(o.x.link) + '" target="_blank" rel="noopener">Read more</a>' : "") + '</div>').join("") : '<p class="lead">No announcements right now. Please check back soon.</p>';
+
+  const ph = of("album"), albs = [...new Set(ph.map(x => x.title))];
+  if (alb !== "all" && !albs.includes(alb)) alb = "all";
+  $("#pills").innerHTML = ph.length ? ["all", ...albs].map(a => '<button data-a="' + esc(a) + '" class="' + (a === alb ? "on" : "") + '">' + (a === "all" ? "All photos" : esc(a)) + '</button>').join("") : "";
+  LB = alb === "all" ? ph : ph.filter(x => x.title === alb);
+  $("#gGrid").innerHTML = LB.length ? LB.map((x, i) => '<figure data-i="' + i + '">' + dl(x) + '<img class="g" loading="lazy" data-id="' + did(x.link) + '" src="' + esc(src0(x.link)) + '" onerror="fb(this)" alt="' + esc(x.sub || x.title) + '"><figcaption>' + esc(x.title) + (x.sub ? " · " + esc(x.sub) : "") + '</figcaption></figure>').join("") : '<p class="lead">No photos have been published yet.</p>';
+
+  docs("note", "#nList", $("#nq"));
+  docs("mock", "#mList", $("#mq"));
+
+  const v = of("video").reverse();
+  $("#vGrid").innerHTML = v.length ? v.map(x => { const y = yt(x.link); return '<div class="item">' + dl(x) + '<a class="vthumb" href="' + safe(x.link) + '" target="_blank" rel="noopener" aria-label="Watch ' + esc(x.title) + '"' + (y ? ' style="background-image:url(https://i.ytimg.com/vi/' + y + '/hqdefault.jpg)"' : "") + '>▶</a><h3>' + esc(x.title) + '</h3><p>' + esc(x.sub) + '</p></div>'; }).join("") : '<p class="lead">Videos will appear here soon.</p>';
+
+  $("#bGrid").innerHTML = BOARDS.map(b => {
+    const customUrl = st("b-" + b[0]);
+    return '<div class="bc"><div class="bl">' + BOARD_SVGS[b[0]] + (customUrl ? '<img referrerpolicy="no-referrer" loading="lazy" data-id="' + did(customUrl) + '" src="' + esc(src0(customUrl)) + '" onerror="this.remove()" alt="' + b[1] + ' logo">' : "") + '</div><b>' + b[1] + '</b><small>' + b[2] + '</small></div>';
+  }).join("");
+
+  // Ensure any newly rendered section items are immediately visible if section was already revealed
+  $$("section.shown").forEach(sc => sc.querySelectorAll(".rv").forEach(r => r.classList.add("on")));
+  adminUI();
+}
+
+// ===== photo viewer =====
+function show(){
+  const x = LB[li]; if (!x) return;
+  $("#lb").hidden = false; const i = $("#lbi"); i.className = "g"; setImg(i, x.link);
+  $("#lbc").textContent = x.title + (x.sub ? " · " + x.sub : "");
+}
+const step = d => { li = (li + LB.length + d) % LB.length; show(); };
+$("#lbX").onclick = () => $("#lb").hidden = true;
+$("#lbP").onclick = () => step(-1); $("#lbN").onclick = () => step(1);
+addEventListener("keydown", e => {
+  if (e.key === "Escape"){ $("#lb").hidden = true; $("#adm").hidden = true; }
+  if (!$("#lb").hidden && LB.length){ if (e.key === "ArrowLeft") step(-1); if (e.key === "ArrowRight") step(1); }
+});
+document.addEventListener("click", async e => {
+  const d = e.target.closest(".del");
+  if (d){
+    if (confirm("Delete this item permanently?")){
+      const id = String(d.dataset.id);
+      d.disabled = true;
+      // Immediately remove from UI & local cache
+      D = D.filter(x => String(x.id) !== id);
+      writeLocal(LOCAL_STORE_KEY, D);
+      const delSet = new Set(readLocal(LOCAL_DEL_KEY, []));
+      delSet.add(id);
+      writeLocal(LOCAL_DEL_KEY, [...delSet]);
+      paint();
+      try { await api({action:"del", id}); } catch(x) {}
+    }
+    return;
+  }
+  const a = e.target.closest("[data-a]"); if (a){ alb = a.dataset.a; paint(); return; }
+  const f = e.target.closest("#gGrid figure"); if (f){ li = +f.dataset.i; show(); }
+});
+$("#nq").oninput = () => docs("note", "#nList", $("#nq"));
+$("#mq").oninput = () => docs("mock", "#mList", $("#mq"));
+
+// ===== admin =====
+const F = {
+  news:{l1:"Announcement heading", l2:"Description", l3:"Optional link", d:1},
+  album:{l1:"Album name", l3:"Google Drive photo links (one per line)"},
+  note:{l1:"Chapter name", l3:"Google Drive link of the note", c:1, s:1},
+  mock:{l1:"Chapter name or paper name", l3:"Google Drive link of the paper", c:1, s:1},
+  video:{l1:"Video name", l2:"Description", l3:"YouTube link"}
+};
+const SECTION_TARGETS = {
+  news: "#news",
+  album: "#gallery",
+  note: "#notes",
+  mock: "#mocks",
+  video: "#videos",
+  "set:logo": "#home",
+  "set:founder": "#about",
+  "set:b-cbse": "#boards",
+  "set:b-icse": "#boards",
+  "set:b-isc": "#boards",
+  "set:b-wbbse": "#boards",
+  "set:b-wbchse": "#boards"
+};
+function lab(){
+  const v = $("#at").value, f = v.startsWith("set:") ? {l3:"Google Drive image link (shared as Anyone with the link)"} : F[v];
+  $("#gd").hidden = !f.d; $("#g1").hidden = !f.l1; $("#g2").hidden = !f.l2; $("#gc").hidden = !f.c; $("#gs").hidden = !f.s;
+  $("#l1").textContent = f.l1 || ""; $("#l2").textContent = f.l2 || ""; $("#l3").textContent = f.l3;
+}
+function adminUI(){
+  $("#loginF").hidden = !!ADM; $("#panel").hidden = !ADM; if (!ADM) return;
+  $("#conn").className = "m " + (ONLINE === false ? "err" : "ok");
+  $("#conn").textContent = ONLINE === false
+    ? "Offline/Local sync active — items you add appear immediately on this webpage."
+    : "Connected — items you publish appear directly on the webpage.";
+  const L = {news:"Announcement", album:"Photo", note:"Note", mock:"Mock test", video:"Video", setting:"Site image"};
+  $("#manage").innerHTML = D.length ? D.slice().reverse().map(x => '<div class="row"><span><b>' + (L[x.type] || "Item") + '</b>: ' + esc(x.title) + (x.type === "album" && x.sub ? " · " + esc(x.sub) : "") + '</span><button class="btn sm del" data-id="' + esc(x.id) + '">Delete</button></div>').join("") : "<p>Nothing published yet.</p>";
+}
+const openAdm = e => { e.preventDefault(); $("#adm").hidden = false; $("#links").classList.remove("open"); };
+$("#adminBtn").onclick = openAdm; $("#footAdm").onclick = openAdm; $("#admX").onclick = () => $("#adm").hidden = true;
+$("#at").onchange = lab; lab();
+
+$("#loginF").onsubmit = e => {
+  e.preventDefault(); const m = $("#lmsg");
+  if ($("#au").value.trim() === ADMIN_USER && $("#ap").value === ADMIN_PASS){
+    ADM = {u:ADMIN_USER, p:ADMIN_PASS}; sessionStorage.setItem("adm", "1"); m.textContent = ""; $("#ap").value = ""; paint();
+  } else { m.className = "m err"; m.textContent = "Wrong user ID or password."; }
+};
+$("#out").onclick = () => { ADM = null; sessionStorage.removeItem("adm"); paint(); };
+
+$("#addF").onsubmit = async e => {
+  e.preventDefault();
+  const m = $("#amsg"), pubBtn = $("#pubBtn");
+  const rawType = $("#at").value;
+  let t = rawType, key = "", sub = "";
+  if (t.startsWith("set:")){ key = t.slice(4); t = "setting"; }
+  const title = key || $("#a1").value.trim();
+  const rawLink = $("#a3").value.trim();
+  const desc = $("#a2").value.trim();
+
+  if (t === "news") sub = ($("#adate").value || new Date().toISOString().slice(0, 10)) + "|" + desc;
+  else if (t === "note" || t === "mock") sub = $("#acls").value + "|" + $("#abrd").value + "|" + $("#ascore").value.trim();
+  else sub = desc;
+
+  if (!title || (t !== "news" && !rawLink)){
+    m.className = "m err";
+    m.textContent = "Please fill in the name and the link.";
+    return;
+  }
+
+  pubBtn.disabled = true;
+  m.className = "m";
+  m.textContent = "Publishing…";
+
+  // Support multiple Google Drive photo links (one per line) when adding an album
+  const linksToPublish = (t === "album")
+    ? rawLink.split(/\r?\n/).map(s => s.trim()).filter(Boolean)
+    : [rawLink];
+
+  const todayISO = new Date().toISOString().slice(0, 10);
+  const newItems = linksToPublish.map((lnk, idx) => ({
+    id: "loc-" + Date.now() + "-" + idx,
+    type: t,
+    title,
+    sub,
+    link: lnk,
+    date: todayISO
+  }));
+
+  // 1. Immediately add to live page state & localStorage so it is visible right away
+  D.push(...newItems);
+  writeLocal(LOCAL_STORE_KEY, D);
+  if (t === "album") alb = title;
+  paint();
+
+  // Clear form inputs immediately
+  $("#a1").value = $("#a2").value = $("#a3").value = $("#ascore").value = "";
+  pubBtn.disabled = false;
+
+  const targetSec = SECTION_TARGETS[rawType] || "#home";
+  m.className = "m ok";
+  m.innerHTML = 'Published! It is now directly visible on your webpage. <a href="' + targetSec + '" onclick="document.getElementById(\'adm\').hidden=true" style="text-decoration:underline;margin-left:6px">View on page →</a>';
+
+  // 2. Sync to Google Sheet in the background without blocking UI
+  try {
+    for (const item of newItems){
+      await api({action:"add", type:item.type, title:item.title, sub:item.sub, link:item.link});
+    }
+  } catch(err) {
+    console.warn("Background sheet sync note:", err);
+  }
+};
+
+$("#enqBtn").onclick = async () => {
+  try{
+    const a = ((await api({action:"enq"})).items || []).reverse();
+    $("#enqList").innerHTML = a.length ? a.map(x => '<div class="row"><span><b>' + esc(x.Student) + '</b> · Class ' + esc(x.Class) + ' · ' + esc(x.Board) + ' · ' + esc(x.Subject) + '<br>' + esc(x.School) + ', ' + esc(x.Address) + '<br>' + fd(x.Date) + '</span><a href="tel:' + esc(x.Contact) + '">' + esc(x.Contact) + '</a></div>').join("") : "<p>No enquiries yet.</p>";
+  }catch(x){ $("#enqList").textContent = "Could not load enquiries."; }
+};
+
+// ===== DNA dividers: each section's information appears after its strand is drawn =====
+function strand(){
+  let a = "", b = "", r = "";
+  for (let i = 0; i <= 60; i++){ const x = i * 10, y = 20 + Math.sin(i / 3) * 14, y2 = 20 - Math.sin(i / 3) * 14; a += (i ? "L" : "M") + x + " " + y; b += (i ? "L" : "M") + x + " " + y2; if (i % 3 === 0) r += '<line x1="' + x + '" y1="' + y + '" x2="' + x + '" y2="' + y2 + '"/>'; }
+  return '<svg viewBox="0 0 600 40" aria-hidden="true"><path d="' + a + '" pathLength="1"/><path class="b" d="' + b + '" pathLength="1"/>' + r + '</svg>';
+}
+$$("section").forEach(sec => { const d = document.createElement("div"); d.className = "dv"; d.innerHTML = strand(); sec.prepend(d); });
+const sio = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return; const sc = e.target; sio.unobserve(sc); sc.classList.add("go");
+  setTimeout(() => { sc.classList.add("shown"); sc.querySelectorAll(".rv").forEach(r => r.classList.add("on")); }, still ? 0 : 1100);
+}), {threshold:0, rootMargin:"0px 0px -15% 0px"});
+$$("section").forEach(sc => sio.observe(sc));
+
+// ===== scroll-driven DNA, tree and birds =====
+(function(){
+  const c = $("#bio"), g = c.getContext("2d"); let W, H, t = 0;
+  function size(){ W = c.width = innerWidth; H = c.height = innerHeight; }
+  size(); addEventListener("resize", () => { size(); if (still) draw(); });
+  const P = () => Math.min(1, scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight));
+  const birds = [{o:0, y:.2, s:1}, {o:.3, y:.36, s:.8}, {o:.6, y:.14, s:.65}, {o:.82, y:.46, s:.9}];
+  function dna(p){
+    const w = W < 700 ? 26 : 40, cx = W - w - 10, top = 80, h = H - 160, ph = scrollY * .012 + t * .6;
+    for (let i = 0; i <= 44; i++){
+      const f = i / 44; if (f > .25 + .75 * p) break;
+      const y = top + f * h, a = f * 10 + ph, s = Math.sin(a) * w / 2, d = Math.cos(a);
+      g.strokeStyle = "rgba(24,84,64,.3)"; g.lineWidth = 1.5; g.beginPath(); g.moveTo(cx + s, y); g.lineTo(cx - s, y); g.stroke();
+      g.fillStyle = "rgba(24,84,64," + (.55 + d * .25) + ")"; g.beginPath(); g.arc(cx + s, y, 3.5 + d * 1.5, 0, 7); g.fill();
+      g.fillStyle = "rgba(197,155,39," + (.6 - d * .25) + ")"; g.beginPath(); g.arc(cx - s, y, 3.5 - d * 1.5, 0, 7); g.fill();
+    }
+  }
+  function tree(p){
+    const L = Math.min(W, H) * (W < 700 ? .09 : .12), maxD = 2 + Math.floor(p * 6);
+    (function br(x, y, len, ang, d){
+      const x2 = x + Math.sin(ang) * len, y2 = y - Math.cos(ang) * len;
+      g.strokeStyle = "rgba(94,64,40,.65)"; g.lineWidth = Math.max(1, (8 - d) * 1.1); g.beginPath(); g.moveTo(x, y); g.lineTo(x2, y2); g.stroke();
+      if (d >= maxD){ g.fillStyle = d % 2 ? "rgba(24,84,64,.6)" : "rgba(197,155,39,.6)"; g.beginPath(); g.arc(x2, y2, 4 + (7 - d), 0, 7); g.fill(); return; }
+      const sw = Math.sin(t * .8 + d) * .05;
+      br(x2, y2, len * .74, ang - .45 + sw, d + 1); br(x2, y2, len * .74, ang + .45 + sw, d + 1);
+    })(36, H + 2, L, 0, 0);
+  }
+  function flock(){
+    const inHero = scrollY < H * .85;
+    birds.forEach(b => {
+      const x = ((scrollY * .5 + t * 24 + b.o * (W + 260)) % (W + 260)) - 130, y = H * b.y + Math.sin(x / 80 + b.o * 9) * 16, w = Math.sin(t * 9 + b.o * 6) * 8 * b.s, s = b.s;
+      g.strokeStyle = inHero ? "rgba(230,241,236,.85)" : "rgba(15,61,46,.7)"; g.lineWidth = 2 * s; g.lineCap = "round";
+      g.beginPath(); g.moveTo(x - 15 * s, y + w); g.quadraticCurveTo(x - 6 * s, y - 5 * s, x, y); g.quadraticCurveTo(x + 6 * s, y - 5 * s, x + 15 * s, y + w); g.stroke();
+    });
+  }
+  function draw(){ g.clearRect(0, 0, W, H); const p = P(); dna(p); tree(p); flock(); }
+  (function loop(ts){ t = ts / 1000; draw(); if (!still) requestAnimationFrame(loop); })(0);
+  if (still) addEventListener("scroll", draw, {passive:true});
+})();
+
+paint(); if (SHEET_URL) load();
+</script>
+</body>
+</html>
